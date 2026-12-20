@@ -1,6 +1,11 @@
-# TimeVault | Operating Systems Project Report
+# TimeVault technical report
 
-[Download the printable report](TimeVault.pdf)
+[Read the current 11-page report](../docs/Report.pdf) · [View the presentation](../docs/Slides.pdf) · [Browse all submission files](../docs/README.md)
+
+The current report includes the architecture and state diagrams, GUI screenshots, measured backup times, user manual and team contributions.
+
+## Earlier project overview
+
 
 ### File versioning and recovery
 

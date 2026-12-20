@@ -1,0 +1,5 @@
+PASS: SHA-256 matches
+PASS: unchanged file skipped
+PASS: modification created a new version
+PASS: deletion recorded
+PASS: restored bytes match the original
